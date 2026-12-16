@@ -1519,6 +1519,35 @@
     },
     {
       "Park": {
+        "Name": "Booti Booti National Park",
+        "Url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/booti-booti-national-park",
+        "Id": "ebf678b3-09f4-4ac0-9538-a6496d933556",
+        "ItemName": "Booti-Booti-National-Park"
+      },
+      "Closed": false,
+      "PartClosed": true,
+      "ClosedAreasCount": 1,
+      "LastReviewed": "2026-10-05T17:15:58",
+      "EffectiveFrom": "2026-12-15T11:00:00",
+      "Categories": [
+        "Closed areas"
+      ],
+      "Alerts": [
+        {
+          "ID": "npws-fis@id.ngcomms.net/eme/13614801",
+          "EffectiveFrom": "2026-12-15T11:00:00",
+          "EffectiveTo": "2026-12-17T11:00:00",
+          "LastReviewed": "2026-10-05T17:15:58",
+          "Title": "The Ruins campground maintenance closure",
+          "ItemName": null,
+          "Category": "Closed areas",
+          "DescriptionHtml": "<p>The Ruins campground and picnic area in Booti Booti National Park is closed for maintenance from 15 December to 17 December 2026.&#xA0;</p>\n\n<p>For further information, please contact Manning Great Lakes Area Office on 02 6591 0300.</p>",
+          "IsKml": false
+        }
+      ]
+    },
+    {
+      "Park": {
         "Name": "Borenore Karst Conservation Reserve",
         "Url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/borenore-karst-conservation-reserve",
         "Id": "9c5bcd45-b6ce-4a4f-a2c6-b6731f8b2cf4",
@@ -5328,35 +5357,6 @@
           "ItemName": null,
           "Category": "Closed parks",
           "DescriptionHtml": "<p>Jenolan Karst Conservation Reserve (including the Visitor Precinct&#xA0;and&#xA0;walking tracks)&#xA0;is closed until 31st December 2026 while major infrastructure repairs and&#xA0;upgrades are underway.</p>\n\n<p>There is no access to the Reserve or&#xA0;Jenolan Caves via the Six Foot Track.</p>\n\n<p><a href=\"https://www.legislation.nsw.gov.au/#/view/regulation/2019/408/full\">Penalties apply for non-compliance</a>. For more information, contact the Oberon&#xA0;NPWS office on 6336 6200.</p>",
-          "IsKml": false
-        }
-      ]
-    },
-    {
-      "Park": {
-        "Name": "Jervis Bay National Park",
-        "Url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/jervis-bay-national-park",
-        "Id": "240db8ee-2a76-47e2-ba84-3c446f46052c",
-        "ItemName": "Jervis-Bay-National-Park"
-      },
-      "Closed": false,
-      "PartClosed": false,
-      "ClosedAreasCount": 0,
-      "LastReviewed": "2026-10-16T09:40:57",
-      "EffectiveFrom": "2026-07-06T07:00:00",
-      "Categories": [
-        "Other planned events"
-      ],
-      "Alerts": [
-        {
-          "ID": "npws-fis@id.ngcomms.net/eme/13280101",
-          "EffectiveFrom": "2026-07-06T07:00:00",
-          "EffectiveTo": "2026-12-14T17:00:00",
-          "LastReviewed": "2026-10-16T09:40:57",
-          "Title": "Notice of 1080 ongoing program",
-          "ItemName": null,
-          "Category": "Other planned events",
-          "DescriptionHtml": "<p>NSW National Parks and Wildlife Service (NPWS) is conducting an ongoing ground baiting program from Monday&#xA0;20&#xA0;July&#xA0;2026&#xA0;to Friday&#xA0;11&#xA0;December&#xA0;2026. The operation will use 1080 (sodium fluoroacetate) poison for the control of foxes.</p>\n\n<p>The program will take place in Jervis Bay&#xA0;National Park.</p>\n\n<p>The program is designed to minimise predator impacts on wildlife, especially threatened species.&#xA0;</p>\n\n<p>Signs will be placed at the entry to the baiting location. Domestic pets are not permitted in NSW National Parks managed lands. Pets and working dogs may be affected (1080 is lethal to cats and dogs). Pets and working dogs must be restrained or muzzled in the vicinity and must not enter the baiting location. In the event of accidental poisoning seek immediate veterinary assistance.</p>\n\n<p>Please contact the local Shoalhaven&#xA0;NPWS area office for more information on 02 4428 6300.</p>",
           "IsKml": false
         }
       ]
